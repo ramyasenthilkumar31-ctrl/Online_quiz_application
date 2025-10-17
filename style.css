@@ -1,0 +1,188 @@
+/* =============================
+   🌈 Creative Online Quiz CSS
+   ============================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #a5b4fc, #c7d2fe, #f0f9ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  animation: bgMove 15s infinite alternate ease-in-out;
+}
+
+/* Background animation */
+@keyframes bgMove {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 400px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+h1, h2 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.page {
+  display: none;
+  animation: fadeIn 0.6s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Auth Page */
+.auth-box input {
+  width: 90%;
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.8);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.auth-box input:focus {
+  box-shadow: 0 0 10px #93c5fd;
+}
+
+/* Buttons */
+button {
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  border: none;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #4338ca, #2563eb);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37,99,235,0.3);
+}
+
+/* Category Buttons */
+.categories {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.cat-btn {
+  padding: 18px;
+  border-radius: 15px;
+  border: none;
+  font-size: 15px;
+  color: #1e3a8a;
+  background: linear-gradient(145deg, #eef2ff, #e0e7ff);
+  transition: all 0.3s ease;
+  box-shadow: 2px 4px 8px rgba(0,0,0,0.1);
+}
+
+.cat-btn:hover {
+  background: linear-gradient(145deg, #c7d2fe, #e0e7ff);
+  transform: translateY(-3px);
+}
+
+/* Quiz Page */
+.question {
+  background: rgba(255, 255, 255, 0.8);
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+.question:hover {
+  transform: scale(1.01);
+}
+
+.option {
+  background: #f3f4f6;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.option:hover {
+  background: #e0f2fe;
+  border-color: #2563eb;
+  transform: translateX(5px);
+}
+
+.option.selected {
+  background-color: #2563eb;
+  color: white;
+  font-weight: bold;
+  border: 2px solid #1e3a8a;
+}
+
+.review {
+  background: #f9fafb;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  text-align: left;
+}
+
+
+/* Result Page */
+#result-page p {
+  font-size: 18px;
+  color: #1e3a8a;
+  background: rgba(255,255,255,0.7);
+  border-radius: 12px;
+  padding: 15px;
+  margin: 20px 0;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+}
+
+#back-btn {
+  background: linear-gradient(135deg, #059669, #10b981);
+}
+
+#back-btn:hover {
+  background: linear-gradient(135deg, #047857, #059669);
+}
+;
+
+
+.option:hover {
+  background: #bfdbfe;
+}

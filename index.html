@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Online Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <!-- Login / Signup Page -->
+    <div id="auth-page" class="page active">
+      <h1>🎓 Creative Quiz Hub</h1>
+      <div class="auth-box">
+        <h2>Login / Signup</h2>
+        <input type="text" id="name" placeholder="Enter your name" />
+        <input type="email" id="email" placeholder="Enter your email" />
+        <button id="auth-btn">Start</button>
+      </div>
+    </div>
+
+    <!-- Category Page -->
+    <div id="category-page" class="page">
+      <h2>Select Quiz Category</h2>
+      <div class="categories">
+        <button class="cat-btn" data-cat="maths">➗ Maths</button>
+        <button class="cat-btn" data-cat="ecommerce">🛒 E-Commerce</button>
+        <button class="cat-btn" data-cat="gk">🌍 GK</button>
+        <button class="cat-btn" data-cat="science">🔬 Science</button>
+        <button class="cat-btn" data-cat="computer">💻 Computer</button>
+        <button class="cat-btn" data-cat="agriculture">🌾 Agriculture</button>
+      </div>
+    </div>
+
+    <!-- Quiz Page -->
+    <div id="quiz-page" class="page">
+      <h2 id="quiz-title"></h2>
+      <div id="questions"></div>
+      <button id="submit-btn">Submit Quiz</button>
+    </div>
+
+    <!-- Result Page -->
+    <div id="result-page" class="page">
+  <h2>Quiz Result</h2>
+  <h3 id="score"></h3>
+  <div id="result-details"></div>
+  <button id="back-btn">Back to Categories</button>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
